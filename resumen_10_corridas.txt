@@ -1,0 +1,71 @@
+ALGORITMO GENÉTICO BINARIO PARA RUTINA DE GIMNASIO
+======================================================================
+
+Parámetros usados en las 10 corridas:
+  Población: 50
+  Generaciones: 50
+  Prob. de cruza Pc: 0.9
+  Prob. de mutación Pm: 0.01
+  Elitismo: True
+  Longitud del cromosoma: 176 bits
+
+Resumen por corrida:
+  Corrida  1 | seed=2025 | best_fitness=689.0090 | minutos_semana=129.5
+  Corrida  2 | seed=2026 | best_fitness=684.2771 | minutos_semana=137.1
+  Corrida  3 | seed=2027 | best_fitness=686.0519 | minutos_semana=131.5
+  Corrida  4 | seed=2028 | best_fitness=686.5043 | minutos_semana=134.5
+  Corrida  5 | seed=2029 | best_fitness=687.6498 | minutos_semana=139.2
+  Corrida  6 | seed=2030 | best_fitness=690.3507 | minutos_semana=135.8
+  Corrida  7 | seed=2031 | best_fitness=686.8948 | minutos_semana=125.9
+  Corrida  8 | seed=2032 | best_fitness=685.7400 | minutos_semana=139.2
+  Corrida  9 | seed=2033 | best_fitness=682.5086 | minutos_semana=129.8
+  Corrida 10 | seed=2034 | best_fitness=684.5638 | minutos_semana=139.3
+
+Mejor fitness: 690.3507
+Peor fitness: 682.5086
+Promedio fitness: 686.3550
+Desv. estándar fitness: 2.1861
+
+MEJOR RUTINA GLOBAL
+----------------------------------------------------------------------
+========== MEJOR RUTINA ENCONTRADA ==========
+Fitness final: 690.3507
+
+DÍA 1
+  - Plancha                        | 3 series | 8-10 reps | descanso 120 s | 6.8 min
+  - Press declinado en máquina     | 4 series | 12-15 reps | descanso 120 s | 12.1 min
+  - Dominadas asistidas            | 3 series | 12-15 reps | descanso 60 s | 7.7 min
+  - Elevación de pantorrilla en máquina | 3 series | 12-15 reps | descanso 90 s | 7.2 min
+  Tiempo estimado del día: 33.8 min
+
+DÍA 2
+  - Hip thrust en máquina          | 4 series | 12-15 reps | descanso 120 s | 12.6 min
+  - Prensa de pierna               | 4 series | 6-8 reps | descanso 120 s | 10.9 min
+  - Elevaciones laterales          | 4 series | 10-12 reps | descanso 120 s | 10.4 min
+  - Remo con mancuerna             | 2 series | 12-15 reps | descanso 90 s | 5.8 min
+  Tiempo estimado del día: 39.7 min
+
+DÍA 3
+  - Fondos asistidos en máquina    | 4 series | 6-8 reps | descanso 90 s | 8.9 min
+  - Face pull                      | 2 series | 8-10 reps | descanso 90 s | 4.2 min
+  - Press de pecho en máquina      | 3 series | 6-8 reps | descanso 90 s | 6.9 min
+  - Hip thrust en máquina          | 3 series | 6-8 reps | descanso 120 s | 8.4 min
+  Tiempo estimado del día: 28.4 min
+
+DÍA 4
+  - Curl de bíceps con mancuerna   | 3 series | 12-15 reps | descanso 90 s | 7.2 min
+  - Remo con mancuerna             | 4 series | 12-15 reps | descanso 120 s | 12.1 min
+  - Press de pecho en máquina      | 2 series | 12-15 reps | descanso 60 s | 5.3 min
+  - Pájaros con mancuerna          | 4 series | 6-8 reps | descanso 120 s | 9.4 min
+  Tiempo estimado del día: 34.0 min
+
+Tiempo estimado total semanal: 135.8 min
+
+------ RESUMEN DE VOLUMEN SEMANAL ------
+pecho    ->   30.1 / objetivo 30
+espalda  ->   31.9 / objetivo 30
+pierna   ->   35.3 / objetivo 36
+hombro   ->   21.8 / objetivo 20
+biceps   ->   14.2 / objetivo 16
+triceps  ->   16.7 / objetivo 16
+core     ->   13.7 / objetivo 14
